@@ -12,16 +12,12 @@ import portfolio2022Webp from "@/app/assets/images/portfolio/portfolio2022.webp"
 import portfolio2022Jpg from "@/app/assets/images/portfolio/portfolio2022.jpg";
 import markupGuideWebp from "@/app/assets/images/portfolio/markup_guide.webp";
 import markupGuideJpg from "@/app/assets/images/portfolio/markup_guide.jpg";
-import targetMarketingWebp from "@/app/assets/images/portfolio/targetmarketing.webp";
-import targetMarketingJpg from "@/app/assets/images/portfolio/targetmarketing.jpg";
 import portfolio2021Webp from "@/app/assets/images/portfolio/portfolio2021.webp";
 import portfolio2021Jpg from "@/app/assets/images/portfolio/portfolio2021.jpg";
 import xeWebp from "@/app/assets/images/portfolio/xe01.webp";
 import xeJpg from "@/app/assets/images/portfolio/xe01.jpg";
 import tonyryuWebp from "@/app/assets/images/portfolio/tonyryu01.webp";
 import tonyryuJpg from "@/app/assets/images/portfolio/tonyryu01.jpg";
-import uniuniWebp from "@/app/assets/images/portfolio/uniuni.webp";
-import uniuniJpg from "@/app/assets/images/portfolio/uniuni.jpg";
 
 import detailPortfolio2025Webp from "@/app/assets/images/portfolio/details/detail-portfolio2025.webp";
 import detailPortfolio2025Jpg from "@/app/assets/images/portfolio/details/detail-portfolio2025.jpg";
@@ -37,8 +33,6 @@ import detailPortfolio2022Webp from "@/app/assets/images/portfolio/details/detai
 import detailPortfolio2022Jpg from "@/app/assets/images/portfolio/details/detail-portfolio2022.jpg";
 import detailMarkupGuideWebp from "@/app/assets/images/portfolio/details/detail-markupguide.webp";
 import detailMarkupGuideJpg from "@/app/assets/images/portfolio/details/detail-markupguide.jpg";
-import detailTargetMarketingWebp from "@/app/assets/images/portfolio/details/detail-targetmarketing.webp";
-import detailTargetMarketingJpg from "@/app/assets/images/portfolio/details/detail-targetmarketing.jpg";
 import detailPortfolio2021Webp from "@/app/assets/images/portfolio/details/detail-portfolio2021.webp";
 import detailPortfolio2021Jpg from "@/app/assets/images/portfolio/details/detail-portfolio2021.jpg";
 import detailXe01Webp from "@/app/assets/images/portfolio/details/detail-xe01.webp";
@@ -51,8 +45,6 @@ import detailTonyryuWebp from "@/app/assets/images/portfolio/details/detail-tony
 import detailTonyryuJpg from "@/app/assets/images/portfolio/details/detail-tonyryu.jpg";
 import detailTonyryu02Webp from "@/app/assets/images/portfolio/details/detail-tonyryu02.webp";
 import detailTonyryu02Jpg from "@/app/assets/images/portfolio/details/detail-tonyryu02.jpg";
-import detailUniuniWebp from "@/app/assets/images/portfolio/details/detail-uniuni.webp";
-import detailUniuniJpg from "@/app/assets/images/portfolio/details/detail-uniuni.jpg";
 
 import { StaticImageData } from "next/image";
 
@@ -175,19 +167,6 @@ export const workItems: WorkItem[] = [
     detailImages: [{ webp: detailMarkupGuideWebp, jpg: detailMarkupGuideJpg }],
   },
   {
-    id: "targetmarketing",
-    title: "타겟 마케팅 솔루션",
-    term: "2023.02",
-    summary: "SKT 데이터 마케팅 자동화 관련 B2B 웹사이트",
-    description: "SKT의 데이터 마케팅 자동화 플랫폼과 연계된 B2B 성격의 웹사이트로, 휴머스온 재직 시절 진행한 프로젝트입니다. React 환경에서 퍼블리싱 작업 전반을 담당했습니다.",
-    contribution: "100%",
-    skills: "HTML5, CSS3, SCSS, React",
-    url: "https://www.targetmarketing.co.kr",
-    imageWebp: targetMarketingWebp,
-    imageJpg: targetMarketingJpg,
-    detailImages: [{ webp: detailTargetMarketingWebp, jpg: detailTargetMarketingJpg }],
-  },
-  {
     id: "portfolio2021",
     title: "개인 포트폴리오 사이트 2021",
     term: "2021.12",
@@ -232,18 +211,5 @@ export const workItems: WorkItem[] = [
       { webp: detailTonyryuWebp, jpg: detailTonyryuJpg },
       { webp: detailTonyryu02Webp, jpg: detailTonyryu02Jpg },
     ],
-  },
-  {
-    id: "uniuni",
-    title: "UNIUNI",
-    term: "2020.06",
-    summary: "베트남 대상 모바일 화장품 리뷰 커뮤니티",
-    description: "베트남 사용자를 타겟으로 한 모바일 전용 화장품 리뷰 커뮤니티 사이트입니다. 엑스이허브 재직 시절에 제작된 프로젝트로, 모바일 환경에 최적화된 UI 설계와 뷰티 커뮤니티 특성에 맞는 마크업이 요구되었습니다. 현재는 서비스가 종료되어 사이트가 폐쇄된 상태입니다.",
-    contribution: "100%",
-    skills: "HTML5, CSS3, SCSS, jQuery",
-    url: "https://prj-kbeauty.xehub.co.kr",
-    imageWebp: uniuniWebp,
-    imageJpg: uniuniJpg,
-    detailImages: [{ webp: detailUniuniWebp, jpg: detailUniuniJpg }],
   },
 ];
